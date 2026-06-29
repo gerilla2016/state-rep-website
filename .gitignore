@@ -1,0 +1,35 @@
+# Editor folders and settings
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+
+*.log
+
+# Temporary files
+
+*.tmp
+*.bak
+*.swp
+
+# Compressed archives
+
+*.zip
+*.rar
+*.7z
+
+# Node/dependency folders, if added later
+
+node_modules/
+
+# Build/output folders, if added later
+
+dist/
+build/

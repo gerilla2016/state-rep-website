@@ -1,0 +1,482 @@
+* {
+  font-size: 25px;
+  font-family: "lato", sans-serif;
+  color: white;
+}
+body {
+  margin: 0px;
+  padding: 0px;
+}
+/********************************************** smartphone adjustment **************************/
+/**********************************************************************************************/
+
+@media only screen and (min-width: 350px) {
+  .menu-bar {
+    background-color: white;
+    width: 100%;
+    border-bottom: 1px solid black;
+    height: 17vh;
+  }
+  .menu-image {
+    width: 170px;
+    height: 90px;
+    margin-left: -5%;
+    margin-bottom: -20%;
+  }
+
+  .hamburger {
+    color: black;
+    margin-left: 50%;
+    margin-top: 10%;
+    font-size: 50px;
+  }
+  .dropdown {
+    height: 0%;
+    width: 100%;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.829);
+    overflow-y: hidden;
+    transition: 0.5s;
+  }
+
+  .list {
+    position: relative;
+    top: 25%;
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+  }
+  .dropdown a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 30px;
+    color: white;
+    display: block;
+    transition: 0.3s;
+  }
+  .buttons {
+    margin-left: 70%;
+    margin-top: -20%;
+    display: flex;
+    flex-direction: column;
+  }
+  .button {
+    margin: 3%;
+  }
+
+  .button-1,
+  .button-2 {
+    text-decoration: none;
+    font-size: 15px;
+  }
+
+  .button-1 {
+    padding: 7% 10%;
+    background-color: rgb(51, 51, 182);
+    color: rgb(255, 255, 255);
+  }
+  .button-2 {
+    padding: 6% 18%;
+    background-color: rgb(190, 35, 35);
+    color: rgb(255, 255, 255);
+  }
+
+  .contact {
+    position: relative;
+    min-height: 100vh;
+    padding: 50px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+      url("../img/capitol-back.jpg");
+    background-size: cover;
+    background-position: center;
+  }
+  .contact .content {
+    max-width: 800px;
+    text-align: center;
+  }
+  .contact .content h2 {
+    margin-top: -20%;
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+  }
+  .contact .content p {
+    font-size: 15px;
+    font-weight: 300;
+    color: white;
+  }
+  .container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+  }
+  .container .contact-info .box {
+    position: relative;
+    padding: 5px 0;
+    display: flex;
+  }
+
+  .container .contact-info .box .icon {
+    min-width: 40px;
+    height: 40px;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 13px;
+  }
+  .container .fa {
+    color: black;
+  }
+  .container .contact-info .box .text {
+    display: flex;
+    margin-left: 20px;
+    font-size: 10px;
+    color: white;
+    flex-direction: column;
+    font-weight: 300;
+  }
+  .info {
+    font-size: 15px;
+    color: white;
+  }
+  .container .contact-info .box .text h3 {
+    margin-top: 2%;
+    font-weight: 400;
+    color: #00bcd4;
+    font-size: 20px;
+  }
+  .contactform h2 {
+    font-size: 20px;
+    color: #00bcd4;
+    font-weight: 500;
+  }
+  .contactform .inputbox {
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+  }
+  .contactform .inputbox input,
+  .contactform .inputbox textarea {
+    resize: none;
+    color: black;
+  }
+  .contactform .inputbox input[type="submit"] {
+    width: 100px;
+    background: #00bcd4;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 18px;
+  }
+}
+@media only screen and (min-width: 400px) {
+  .menu-bar {
+    height: 12vh;
+  }
+  .menu-image {
+    margin-top: -5%;
+  }
+  .hamburger {
+    margin-right: 50%;
+  }
+}
+/*************************** 500px landscape adjustments *******************/
+@media only screen and (min-width: 500px) {
+  .menu-bar {
+    height: 15vh;
+  }
+  .menu-image {
+    margin-bottom: -13%;
+  }
+  .hamburger {
+    margin-left: 40%;
+  }
+  .buttons {
+    margin-right: 10%;
+    margin-top: -15%;
+  }
+}
+@media only screen and (min-width: 1300px) {
+  .menu-bar {
+    position: relative;
+    margin: 0%;
+    height: 30vh;
+  }
+  .menu-image {
+    width: 400px;
+    height: 200px;
+    margin-left: -3%;
+    margin-bottom: -9%;
+    margin-top: 0.3%;
+  }
+  .hamburger {
+    margin-left: 40%;
+    font-size: 75px;
+  }
+  .dropdown a {
+    font-size: 50px;
+  }
+  .list {
+    margin-top: -5%;
+  }
+
+  .list a {
+    font-size: 45px;
+  }
+  .list a:hover {
+    color: rgb(74, 185, 236);
+    transition: 0.2s;
+  }
+  .buttons {
+    display: flex;
+    flex-direction: row;
+    margin-top: -9%;
+    margin-left: 58%;
+  }
+  .button-1,
+  .button-2 {
+    font-size: 35px;
+  }
+  .button {
+    margin: 10%;
+  }
+
+  .button-1 {
+    padding: 10% 24%;
+    margin-right: 20%;
+  }
+  .button-1:hover {
+    background-color: rgb(85, 85, 223);
+    transition: 0.2s;
+    color: black;
+  }
+  .button-2 {
+    padding: 14% 35%;
+  }
+  .button-2:hover {
+    background-color: rgb(211, 79, 79);
+    transition: 0.2s;
+    color: black;
+  }
+  .contact .content {
+    margin-top: 15%;
+  }
+  .contact .content h2 {
+    font-size: 40px;
+  }
+  .contact .content p {
+    font-size: 30px;
+  }
+  .container .contact-info .box .icon {
+    min-width: 90px;
+    height: 90px;
+  }
+
+  .icon .fa {
+    font-size: 35px;
+  }
+  .container .contact-info .box .text h3 {
+    font-size: 35px;
+  }
+  .info {
+    margin-top: -5%;
+    font-size: 30px;
+  }
+  .contactform h2 {
+    font-size: 35px;
+  }
+  .contactform .inputbox input,
+  .contactform .inputbox textarea {
+    width: 100%;
+    padding: 5px 0;
+    font-size: 35px;
+    margin: 5px 0;
+    border: none;
+    border-bottom: 2px solid #333;
+    outline: none;
+    resize: none;
+    color: black;
+  }
+  .contactform .inputbox input:focus ~ span,
+  .contactform .inputbox input:valid ~ span,
+  .contactform .inputbox textarea:focus ~ span,
+  .contactform .inputbox textarea:valid ~ span {
+    color: #e91e63;
+    font-size: 12px;
+    transform: translateY(-20px);
+  }
+  .contactform .inputbox input[type="submit"] {
+    width: 100px;
+    background: #00bcd4;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 30px;
+  }
+}
+
+@media only screen and (min-width: 1500px) {
+  .menu-image {
+    margin-bottom: -8%;
+  }
+  .buttons {
+    margin-top: -8%;
+  }
+}
+/***********************************************desktop adjustment *************************/
+
+@media only screen and (min-width: 2000px) {
+  .menu-bar {
+    height: 20vh;
+  }
+  .menu-image {
+    margin-bottom: -7%;
+    height: 250px;
+    width: 650px;
+  }
+  .hamburger {
+    font-size: 100px;
+  }
+  .buttons {
+    margin-top: -6%;
+  }
+  .contact {
+    position: relative;
+    min-height: 100vh;
+    padding: 50px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+      url("../img/capitol-back.jpg");
+    background-size: cover;
+  }
+
+  .contact .content {
+    max-width: 800px;
+    text-align: center;
+  }
+  .contact .content h2 {
+    font-size: 36px;
+    font-weight: 500;
+    color: white;
+  }
+  .contact .content p {
+    font-size: 30px;
+    font-weight: 300;
+    color: white;
+  }
+  .container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+  }
+  .container .contact-info {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+  }
+  .container .contact-info .box {
+    position: relative;
+    padding: 20px 0;
+    display: flex;
+  }
+  .container .contact-info .box .icon {
+    min-width: 60px;
+    height: 60px;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 22px;
+  }
+
+  .container .contact-info .box .text {
+    display: flex;
+    margin-left: 20px;
+    font-size: 16px;
+    color: white;
+    flex-direction: column;
+    font-weight: 300;
+  }
+  .info {
+    font-size: 25px;
+    color: white;
+  }
+  .container .contact-info .box .text h3 {
+    font-size: 30px;
+    font-weight: 500;
+    color: #00bcd4;
+  }
+  .contactform {
+    width: 40%;
+    padding: 40px;
+    background: white;
+  }
+  .contactform h2 {
+    font-size: 30px;
+    color: #333;
+    font-weight: 500;
+  }
+  .contactform .inputbox {
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+  }
+  .contactform .inputbox input,
+  .contactform .inputbox textarea {
+    width: 100%;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    border: none;
+    border-bottom: 2px solid #333;
+    outline: none;
+    resize: none;
+    color: black;
+  }
+  .contactform .inputbox span {
+    position: absolute;
+    left: 0;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    pointer-events: none;
+    transition: 0.5s;
+    color: #666;
+  }
+  .contactform .inputbox input:focus ~ span,
+  .contactform .inputbox input:valid ~ span,
+  .contactform .inputbox textarea:focus ~ span,
+  .contactform .inputbox textarea:valid ~ span {
+    color: #e91e63;
+    font-size: 12px;
+    transform: translateY(-20px);
+  }
+  .contactform .inputbox input[type="submit"] {
+    width: 100px;
+    background: #00bcd4;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 18px;
+  }
+}

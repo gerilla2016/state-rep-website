@@ -1,0 +1,225 @@
+* {
+  font-size: 25px;
+  font-family: "lato", sans-serif;
+  color: black;
+}
+body {
+  padding: 0;
+  margin: 0;
+}
+/*********************************** mobile adjustments ******************************/
+/*************************************************************************************/
+@media only screen and (min-width: 350px) {
+  .menu-bar {
+    background-color: white;
+    width: 100%;
+    border-bottom: 1px solid black;
+    height: 17vh;
+  }
+  .menu-image {
+    width: 170px;
+    height: 90px;
+    margin-left: -5%;
+    margin-bottom: -20%;
+  }
+
+  .hamburger {
+    margin-left: 50%;
+    margin-top: 10%;
+    font-size: 50px;
+  }
+  .dropdown {
+    height: 0%;
+    width: 100%;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.829);
+    overflow-y: hidden;
+    transition: 0.5s;
+  }
+
+  .list {
+    position: relative;
+    top: 25%;
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+  }
+  .dropdown a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 30px;
+    color: white;
+    display: block;
+    transition: 0.3s;
+  }
+  .buttons {
+    margin-left: 70%;
+    margin-top: -20%;
+    display: flex;
+    flex-direction: column;
+  }
+  .button {
+    margin: 3%;
+  }
+
+  .button-1,
+  .button-2 {
+    text-decoration: none;
+    font-size: 15px;
+  }
+
+  .button-1 {
+    padding: 7% 10%;
+    background-color: rgb(51, 51, 182);
+    color: rgb(255, 255, 255);
+  }
+  .button-2 {
+    padding: 6% 18%;
+    background-color: rgb(190, 35, 35);
+    color: rgb(255, 255, 255);
+  }
+
+  .thanks {
+    text-align: center;
+  }
+  .thank-you {
+    color: black;
+    font-size: 30px;
+  }
+  .thanks p {
+    font-size: 16px;
+    color: black;
+  }
+  .iconbox .fa {
+    font-size: 50px;
+  }
+}
+@media only screen and (min-width: 400px) {
+  .menu-bar {
+    height: 12vh;
+  }
+  .menu-image {
+    margin-top: -5%;
+  }
+  .hamburger {
+    margin-right: 50%;
+  }
+}
+/*************************** 500px landscape adjustments *******************/
+@media only screen and (min-width: 500px) {
+  .menu-bar {
+    height: 15vh;
+  }
+  .menu-image {
+    margin-bottom: -13%;
+  }
+  .hamburger {
+    margin-left: 40%;
+  }
+  .buttons {
+    margin-right: 10%;
+    margin-top: -15%;
+  }
+}
+@media only screen and (min-width: 1300px) {
+  .menu-bar {
+    position: relative;
+    margin: 0%;
+    height: 30vh;
+  }
+  .menu-image {
+    width: 400px;
+    height: 200px;
+    margin-left: -3%;
+    margin-bottom: -9%;
+    margin-top: 0.3%;
+  }
+  .hamburger {
+    margin-left: 40%;
+    font-size: 75px;
+  }
+  .dropdown a {
+    font-size: 50px;
+  }
+  .list {
+    margin-top: -5%;
+  }
+
+  .list a {
+    font-size: 45px;
+  }
+  .list a:hover {
+    color: rgb(74, 185, 236);
+    transition: 0.2s;
+  }
+  .buttons {
+    display: flex;
+    flex-direction: row;
+    margin-top: -9%;
+    margin-left: 58%;
+  }
+  .button-1,
+  .button-2 {
+    font-size: 35px;
+  }
+  .button {
+    margin: 10%;
+  }
+
+  .button-1 {
+    padding: 10% 24%;
+    margin-right: 20%;
+  }
+  .button-1:hover {
+    background-color: rgb(85, 85, 223);
+    transition: 0.2s;
+    color: black;
+  }
+  .button-2 {
+    padding: 14% 35%;
+  }
+  .button-2:hover {
+    background-color: rgb(211, 79, 79);
+    transition: 0.2s;
+    color: black;
+  }
+  .thank-you {
+    font-size: 50px;
+  }
+  .thanks p {
+    font-size: 30px;
+  }
+  .iconbox .fa {
+    font-size: 60px;
+    margin: 1%;
+  }
+}
+
+@media only screen and (min-width: 1500px) {
+  .menu-image {
+    margin-bottom: -8%;
+  }
+  .buttons {
+    margin-top: -8%;
+  }
+}
+/************************************* desktop adjustments *********************/
+@media only screen and (min-width: 2000px) {
+  .menu-bar {
+    height: 20vh;
+  }
+  .menu-image {
+    margin-bottom: -7%;
+    height: 250px;
+    width: 650px;
+  }
+  .hamburger {
+    font-size: 100px;
+  }
+  .buttons {
+    margin-top: -6%;
+  }
+}
